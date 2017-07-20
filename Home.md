@@ -72,7 +72,7 @@ _finishing a usable build_
 * Day 2: Continue implementing design
 * Day 3: build countdown timer
    * Morning: BobaBeacon (3 hours)
-   * Afternoon/at home: finish up CoreData for ChooseTimerView using MakeschoolNotes (Dream data type)(2 hours)
+   * Afternoon/at home: finish up CoreData for ChooseTimerView using MakeschoolNotes(2 hours)
 * Day 4: 
    * Boba Beacon (morning)
    * fix bugs
